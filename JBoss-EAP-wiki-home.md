@@ -5,7 +5,6 @@ Aspect | EAP 7.4 | EAP 8
 RHEL Version | RHEL 8 | RHEL 9
 RHEL Image | RedHat:rhel-raw:8.6-gen2:latest | RedHat:rhel-raw:94_gen2:latest
 Repository | jb-eap-7.4-for-rhel-8-x86_64-rpms | jb-eap-8.0-for-rhel-9-x86_64-rpms
-Default JDK | JDK 11 | JDK 17
 Install Command (Default JDK) | sudo yum groupinstall -y jboss-eap7(default **JDK 8**) | sudo yum groupinstall -y jboss-eap8 (default **JDK 17**)
 Install Command (JDK 8) | sudo yum groupinstall -y jboss-eap7 |  
 Install Command (JDK 11) | sudo yum groupinstall -y jboss-eap7-jdk11 | sudo yum groupinstall -y jboss-eap8-jdk11
