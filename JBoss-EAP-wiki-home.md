@@ -1,4 +1,4 @@
-<meta name="wolai" content="4EH3Aj21BP9Mpys5JZMmrm1729665358388" ><h2>Difference between JBossEAP7.4 and  JBossEAP8</h2>
+<meta name="wolai" content="4EH3Aj21BP9Mpys5JZMmrm1729665358388" ><h2>Differences between JBossEAP7.4 and  JBossEAP8</h2>
 
 Aspect | EAP 7.4 | EAP 8
 -- | -- | --
