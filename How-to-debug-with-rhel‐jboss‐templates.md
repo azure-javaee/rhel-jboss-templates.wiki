@@ -1,0 +1,1 @@
+How to debug with rhel-jboss-templates
