@@ -1,6 +1,6 @@
 
 ## Notice
-> rhel-jboss-templates vmss offers have been hided in Azure Portal since [25-03].
+> rhel-jboss-templates vmss offers have been hided in Azure Portal since [25-03](https://issues.redhat.com/browse/COMPAZ-160).
 
 ## Images used in offer(until 2025-2-18)
 
@@ -11,16 +11,22 @@ https://portal.azure.com/#create/<publisher>.<offer>
 https://portal.azure.com/#create/<publisher>.<offer><plan>
 ```
 
+### Images used by BYOS offers
 
-|OfferTType| Publisher | Offer     | JDK Version                 | SKU                  | Version | 
-|-----------|-----------|----------|----------------------------|----------------------|---------|
-|byos-offers| RedHat   | rhel-byos | eap8-openjdk17, eap8-openjdk11 | rhel-lvm94-gen2 | latest  |
-|byos-offers| RedHat   | rhel-byos | Others                     | rhel-lvm86-gen2 | latest  |
-|payg-offers| RedHat    | rh-jboss-eap    | eap74-openjdk8   | rh-jboss-eap74-jdk8-rhel8       | latest         |
-|payg-offers| RedHat    | rh-jboss-eap    | eap74-openjdk11  | rh-jboss-eap74-jdk11-rhel8      | latest         |
-|payg-offers| RedHat    | rh-jboss-eap    | eap74-openjdk17  | rh-jboss-eap74-jdk17-rhel8      | latest         |
-|payg-offers| RedHat    | rh-jboss-eap    | eap8-openjdk11   | rh-jboss-eap8-jdk11-rhel9       | latest  |
-|payg-offers| RedHat    | rh-jboss-eap    | eap8-openjdk17   | rh-jboss-eap8-jdk17-rhel9       | latest  |
+|Publisher | Offer     | JDK Version                 | SKU                  | Version | 
+|-----------|----------|----------------------------|----------------------|---------|
+| RedHat   | rhel-byos | eap8-openjdk17, eap8-openjdk11 | rhel-lvm94-gen2 | latest  |
+| RedHat   | rhel-byos | Others                     | rhel-lvm86-gen2 | latest  |
+
+### Images used by PAYG offers
+
+| Publisher | Offer     | JDK Version                 | SKU                  | Version | 
+|-----------|----------|----------------------------|----------------------|---------|
+| RedHat    | rh-jboss-eap    | eap74-openjdk8   | rh-jboss-eap74-jdk8-rhel8       | latest         |
+| RedHat    | rh-jboss-eap    | eap74-openjdk11  | rh-jboss-eap74-jdk11-rhel8      | latest         |
+| RedHat    | rh-jboss-eap    | eap74-openjdk17  | rh-jboss-eap74-jdk17-rhel8      | latest         |
+| RedHat    | rh-jboss-eap    | eap8-openjdk11   | rh-jboss-eap8-jdk11-rhel9       | latest  |
+| RedHat    | rh-jboss-eap    | eap8-openjdk17   | rh-jboss-eap8-jdk17-rhel9       | latest  |
 
 
 
