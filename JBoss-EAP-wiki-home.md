@@ -14,7 +14,7 @@ EAP_RPM_CONF_DOMAIN | /etc/opt/rh/eap7/wildfly/eap7-domain.conf | /etc/opt/rh/ea
 EAP_HOME | /opt/rh/eap7/root/usr/share | /opt/rh/eap8/root/usr/share
 Service Name | eap7-domain.service | eap8-domain.service
 Service File | /usr/lib/systemd/system/eap7-domain.service | /usr/lib/systemd/system/eap8-domain.service
-Java EE Version | Java EE 8 | Jakarta EE 9
+Java EE Version | Java EE 8 | Jakarta EE 10
 Significant Java EE Changes | - Uses javax.* namespace - Java EE 8 APIs | - Uses jakarta.* namespace - Jakarta EE 9 APIs - Namespace change is the primary difference
 Host Configuration Files | Uses host-master.xml and host-slave.xml | Uses host-primary.xml and host-secondary.xml
 Configurations | /host=master/ | /host=primary/
